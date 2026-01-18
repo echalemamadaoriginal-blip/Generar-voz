@@ -1,0 +1,7 @@
+{
+  "name": "Vocalis AI - Publicidad Pro",
+  "description": "Una aplicación avanzada para generar locuciones profesionales femeninas en español latino para anuncios, optimizada para creadores de contenido.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
